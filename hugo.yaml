@@ -1,9 +1,8 @@
 baseURL: https://julien-noblet.github.io/
 disablePathToLower: true
 locale: fr_fr
-defaultContentLanguage : fr
+defaultContentLanguage: fr
 title: Mon blog
-author: Julien Noblet
 description: Mon blog personnel, mes réflexions et mes projets
 theme: ["PaperMod"]
 enableGitInfo: true
@@ -21,11 +20,14 @@ outputs:
     - JSON # necessary for search
 Params:
   author: Julien Noblet
+  env: production
+  images:
+    - /android-chrome-512x512.png
+  ShowFullTextinRSS: true
   ShowReadingTime: true
   ShowBreadCrumbs: true
   ShowPostNavLinks: true
   ShowCodeCopyButtons: true
-
   socialIcons:
     - name: github
       title: View Source on Github
@@ -37,27 +39,25 @@ privacy:
   googleAnalytics:
     disable: false
     respectDoNotTrack: true
-    
 frontmatter:
   date:
-  - date
-  - publishDate
-  - lastmod
-  - :git
+    - date
+    - publishDate
+    - lastmod
+    - :git
   expiryDate:
-  - expiryDate
+    - expiryDate
   lastmod:
-  - :git
-  - lastmod
-  - :fileModTime
-  - :default
+    - :git
+    - lastmod
+    - :fileModTime
+    - :default
   publishDate:
-  - date
-  - publishDate
+    - date
+    - publishDate
 languages:
   fr:
     weight: 1
-    author: Julien Noblet
     taxonomies:
       categories: categories
       tags: tags
@@ -76,22 +76,19 @@ languages:
           url: https://julien-noblet.github.io/cad-killer/
           weight: 30
     params:
-      author: Julien Noblet
       homeInfoParams:
         Title: Bienvenue sur mon blog
         Content: >
-          ![Logo](/android-chrome-512x512.png)
-          Ici, vous trouverez mes réflexions et mes projets
+          ![Logo](/android-chrome-512x512.png) Ici, vous trouverez mes réflexions et mes projets
+
       editPost:
         URL: "https://github.com/julien-noblet/julien-noblet.github.io/tree/main/content"
         Text: "Suggérer une modification" # edit text
         appendFilePath: true
-    
   en:
     title: My blog
     description: My personal blog, my thoughts and my projects
     weight: 2
-    author: Julien Noblet
     taxonomies:
       categories: categories
       tags: tags
@@ -110,12 +107,11 @@ languages:
           url: https://julien-noblet.github.io/cad-killer/
           weight: 30
     params:
-      author: Julien Noblet
       homeInfoParams:
         Title: Welcome to my blog
         Content: >
-          ![Logo](/android-chrome-512x512.png)
-          Here you will find my thoughts and my projects
+          ![Logo](/android-chrome-512x512.png) Here you will find my thoughts and my projects
+
       editPost:
         URL: "https://github.com/julien-noblet/julien-noblet.github.io/tree/main/content"
         Text: "Suggest Changes" # edit text
