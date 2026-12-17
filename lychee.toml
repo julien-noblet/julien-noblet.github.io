@@ -10,6 +10,7 @@ exclude = [
   'file://.*/asdf&#43;chezmoi.*',
   'https://plessy\.me/.*',
   'https://asdf-vm\.com/.*',
+  'https://maposmatic\.org(/.*)?',
 ]
 
 exclude_path = [
