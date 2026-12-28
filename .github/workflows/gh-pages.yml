@@ -39,7 +39,8 @@ jobs:
         with:
           name: devenv
       - name: Install devenv
-        run: nix profile add nixpkgs#devenv
+        # Pin nixpkgs to avoid broken nixpkgs-unstable builds (NixOS/nixpkgs#606560)
+        run: nix profile add github:nixos/nixpkgs/a7630c161f4332cf89e5b87976a79db3079695e1#devenv
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v6
